@@ -18,7 +18,7 @@ Nesne Tabanlı Programlama dersindeki ödevlerimin hepsini bir arada tutan depo.
 
 ## Uygulama ödevleri (Windows Forms)
 
-Bu altı proje ayrıca kendi bağımsız depolarında da duruyor. Buradaki klasörler o depoların kaynak kodunun kopyası. Her proje kendi çözüm dosyası ve README'siyle bağımsız derlenebilir.
+Bu yedi proje ayrıca kendi bağımsız depolarında da duruyor. Buradaki klasörler o depoların kaynak kodunun kopyası. Her proje kendi çözüm dosyası ve README'siyle bağımsız derlenebilir.
 
 | Klasör | Uygulama | Bağımsız depo | Tarayıcıda dene |
 |---|---|---|---|
@@ -28,12 +28,13 @@ Bu altı proje ayrıca kendi bağımsız depolarında da duruyor. Buradaki klas�
 | [YMH219-ChatApp](YMH219-ChatApp/README.md) | async/await TCP sohbet; TLS (TOFU parmak izi), sunucu parolası, odalar, kalıcı geçmiş, otomatik yeniden bağlanma | [YMH219-ChatApp](https://github.com/kdemirwarehouse/YMH219-ChatApp) | [Demo](https://kdemirwarehouse.github.io/YMH219-ChatApp/) |
 | [YMH219-SpeechApp](YMH219-SpeechApp/README.md) | SAPI + OneCore (Türkçe Tolga) okuma, Vosk ile çevrimdışı Türkçe tanıma, gürültü kapısı | [YMH219-SpeechApp](https://github.com/kdemirwarehouse/YMH219-SpeechApp) | [Dene](https://kdemirwarehouse.github.io/YMH219-SpeechApp/) |
 | [YMH219-FaceRecognition](YMH219-FaceRecognition/README.md) | OpenCvSharp; YuNet DNN / Haar algılama, göz hizalama + CLAHE, LBPH, kalibre güven ve otomatik eşik | [YMH219-FaceRecognition](https://github.com/kdemirwarehouse/YMH219-FaceRecognition) | — |
+| [YMH219-ImageClassifier](YMH219-ImageClassifier/README.md) | ML.NET ile görüntü sınıflandırma; MobileNetV2 (ONNX) transfer öğrenme, 5 çiçek sınıfı (%91,3 test doğruluğu), tüm sınıf olasılıkları, klasörden toplu tahmin, CSV/JSON kayıt | [YMH219-ImageClassifier](https://github.com/kdemirwarehouse/YMH219-ImageClassifier) | — |
 
 Klasörler bağımsız depoların güncel kaynak kodunun birebir kopyasıdır (her biri kendi çözüm dosyası, testleri ve README'siyle
 bağımsız derlenir). Yalnızca depoya özgü `.github/workflows/pages.yml` dosyaları buraya alınmamıştır; tarayıcı sürümleri
 (`web/index.html`) bağımsız depolardan GitHub Pages'e yayınlanır.
 
-**Testler:** her projede `dotnet run --project <Proje>/tests/<Proje>.Tests` (toplam 99 test).
+**Testler:** her projede `dotnet run --project <Proje>/tests/<Proje>.Tests` (toplam 138 test).
 
 ## Hızlı başlangıç
 
