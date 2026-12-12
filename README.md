@@ -18,7 +18,7 @@ Nesne Tabanlı Programlama dersindeki ödevlerimin hepsini bir arada tutan depo.
 
 ## Uygulama ödevleri (Windows Forms)
 
-Bu yedi proje ayrıca kendi bağımsız depolarında da duruyor. Buradaki klasörler o depoların kaynak kodunun kopyası. Her proje kendi çözüm dosyası ve README'siyle bağımsız derlenebilir.
+Bu sekiz proje ayrıca kendi bağımsız depolarında da duruyor. Buradaki klasörler o depoların kaynak kodunun kopyası. Her proje kendi çözüm dosyası ve README'siyle bağımsız derlenebilir.
 
 | Klasör | Uygulama | Bağımsız depo | Tarayıcıda dene |
 |---|---|---|---|
@@ -29,12 +29,13 @@ Bu yedi proje ayrıca kendi bağımsız depolarında da duruyor. Buradaki klasö
 | [YMH219-SpeechApp](YMH219-SpeechApp/README.md) | SAPI + OneCore (Türkçe Tolga) okuma, Vosk ile çevrimdışı Türkçe tanıma, gürültü kapısı | [YMH219-SpeechApp](https://github.com/kdemirwarehouse/YMH219-SpeechApp) | [Dene](https://kdemirwarehouse.github.io/YMH219-SpeechApp/) |
 | [YMH219-FaceRecognition](YMH219-FaceRecognition/README.md) | OpenCvSharp; YuNet DNN / Haar algılama, göz hizalama + CLAHE, LBPH, kalibre güven ve otomatik eşik | [YMH219-FaceRecognition](https://github.com/kdemirwarehouse/YMH219-FaceRecognition) | — |
 | [YMH219-ImageClassifier](YMH219-ImageClassifier/README.md) | ML.NET ile görüntü sınıflandırma; MobileNetV2 (ONNX) transfer öğrenme, 5 çiçek sınıfı (%91,3 test doğruluğu), tüm sınıf olasılıkları, klasörden toplu tahmin, CSV/JSON kayıt | [YMH219-ImageClassifier](https://github.com/kdemirwarehouse/YMH219-ImageClassifier) | — |
+| [YMH219-Translator](YMH219-Translator/README.md) | 12 dilli çeviri; HttpClient + async/await, MyMemory (anahtarsız) / DeepL Free / LibreTranslate zinciri, dil algılama, çeviri geçmişi, sesli okuma, anahtar `ayarlar.local.json`'da | [YMH219-Translator](https://github.com/kdemirwarehouse/YMH219-Translator) | — |
 
 Klasörler bağımsız depoların güncel kaynak kodunun birebir kopyasıdır (her biri kendi çözüm dosyası, testleri ve README'siyle
 bağımsız derlenir). Yalnızca depoya özgü `.github/workflows/pages.yml` dosyaları buraya alınmamıştır; tarayıcı sürümleri
 (`web/index.html`) bağımsız depolardan GitHub Pages'e yayınlanır.
 
-**Testler:** her projede `dotnet run --project <Proje>/tests/<Proje>.Tests` (toplam 138 test).
+**Testler:** her projede `dotnet run --project <Proje>/tests/<Proje>.Tests` (toplam 233 test; Translator için `dotnet test YMH219-Translator`).
 
 ## Hızlı başlangıç
 

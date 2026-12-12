@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\Translator.Core\Translator.Core.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <!-- Yerel ayar dosyası repo kökünde VARSA çıktı klasörüne kopyalanır; yoksa build bozulmaz. -->
+  <ItemGroup>
+    <None Include="..\..\ayarlar.local.json" Link="ayarlar.local.json" Condition="Exists('..\..\ayarlar.local.json')" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Speech" Version="9.0.23" />
+  </ItemGroup>
+
+</Project>
